@@ -13,7 +13,7 @@ const ALLOWED = [
   "http://localhost:5179","http://localhost:5180",
   "http://localhost:5173","http://localhost:5174",
   "http://localhost:5175","http://localhost:5176",
-  "http://localhost:5177","http://localhost:5178",
+  "https://build-hub-odv6.vercel.app/login","http://localhost:5178",
   process.env.ADMIN_URL, process.env.CLIENT_URL,
 ].filter(Boolean).map(u => u.replace(/\/$/, ""));
 
